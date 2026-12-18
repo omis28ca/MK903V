@@ -1,6 +1,6 @@
 # MK903V · Android 7.1.2 firmware
 
-An unofficial Android 7.1.2 port for the **MK903V HDMI stick with an RK3288, 8 GB eMMC and AP6330 Wi-Fi**. Built for digital signage, V14 restores automatic Wi-Fi reconnection after a power cut and provides authorized USB debugging for maintenance.
+An unofficial Android 7.1.2 port for the **MK903V HDMI stick with an RK3288, 8 GB eMMC and AP6330 Wi-Fi**. Built for digital signage, V14 restores automatic Wi-Fi reconnection after a power cut and provides authorized USB debugging for maintenance. I know this is an old stick but i had 50 of them so it was nice to bring them them back to a usable state.
 
 > [!WARNING]
 > **Flashing V14 erases the stick.** The first boot requests a factory wipe. Back up your files, apps and settings, and obtain a working recovery image for your exact board before you start. Flashing an incompatible image can leave the stick unable to boot.
